@@ -1,0 +1,1 @@
+# Gno workspace root: lets `gno test ./...` and `gnodev` find the packages below.
