@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proofgrid - demo video</title>
+<meta name="description" content="Proofgrid: a shared nonogram table on Gno.land. Demo video, 88 seconds.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; background: #0e1116; color: #e8ecf1;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 40px 16px 56px;
+  }
+  main { width: 100%; max-width: 960px; }
+  h1 { font-size: 30px; margin: 0 0 6px; letter-spacing: .01em; }
+  p.lead { margin: 0 0 22px; color: #aab4c0; line-height: 1.6; }
+  video {
+    width: 100%; aspect-ratio: 16 / 9; background: #000;
+    border-radius: 12px; border: 1px solid #262c36; display: block;
+  }
+  ul { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 10px; }
+  li a {
+    display: block; padding: 14px 16px; border-radius: 10px;
+    background: #161b22; border: 1px solid #262c36;
+    color: #e8ecf1; text-decoration: none; line-height: 1.45;
+  }
+  li a:hover, li a:focus-visible { border-color: #ff5a7a; outline: none; }
+  li a span { display: block; color: #8b96a3; font-size: 13px; word-break: break-all; }
+  footer { margin-top: 28px; color: #6f7a87; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Proofgrid</h1>
+  <p class="lead">A shared nonogram table that lives entirely on Gno.land. Strangers finish one
+  picture together, and the realm accepts a cell only when the clues prove it.</p>
+
+  <video controls playsinline preload="metadata" poster="poster.jpg" src="proofgrid-demo.mp4">
+    Your browser cannot play this video.
+    <a href="proofgrid-demo.mp4">Download the demo video (MP4)</a>.
+  </video>
+
+  <ul>
+    <li><a href="https://latest.testnets.gno.land/r/g1eufpen5hhw5s952xvlz7syum8z3jsppnsak8at/proofgrid/v2">
+      Open the live table on the Onyx testnet
+      <span>latest.testnets.gno.land/r/g1eufpen5hhw5s952xvlz7syum8z3jsppnsak8at/proofgrid/v2</span></a></li>
+    <li><a href="https://latest.testnets.gno.land/r/g1eufpen5hhw5s952xvlz7syum8z3jsppnsak8at/proofgrid/v2:b/1">
+      See a finished board
+      <span>Board #1, proven by two addresses</span></a></li>
+    <li><a href="https://github.com/promptbiblejp/proofgrid">
+      Read the source and the README
+      <span>github.com/promptbiblejp/proofgrid</span></a></li>
+  </ul>
+
+  <footer>Demo video, 88 seconds, with narration. MIT licensed.</footer>
+</main>
+</body>
+</html>
