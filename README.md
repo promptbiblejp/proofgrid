@@ -9,7 +9,7 @@ together, and the realm accepts a move only when that move is **logically proven
   path; boards #2 to #6 are open)
 - Realm: `gno.land/r/g1eufpen5hhw5s952xvlz7syum8z3jsppnsak8at/proofgrid/v2`
 - Reusable package: `gno.land/p/g1eufpen5hhw5s952xvlz7syum8z3jsppnsak8at/nonogram`
-- Demo video: `<VIDEO LINK>`
+- Demo video (88 seconds, narrated): https://promptbiblejp.github.io/proofgrid/
 
 ## What it is
 
